@@ -1,0 +1,9 @@
+[project]
+name = "azure-databricks-migration-toolkit"
+version = "0.1.0"
+description = "Legacy T-SQL/Oracle compatibility scanner and readiness scorer for Databricks Spark SQL and Snowflake migrations."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+sql-migrate-assess = "migration_toolkit.cli:main"
