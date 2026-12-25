@@ -1,5 +1,8 @@
 # Azure & Databricks SQL Migration Toolkit
 
+<p align="center"><img src="./assets/migration-matrix.svg" alt="SQL Migration Toolkit — Legacy to Cloud Readiness" width="100%" /></p>
+
+
 [![CI](https://github.com/ShaikTaha1/azure-databricks-migration-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ShaikTaha1/azure-databricks-migration-toolkit/actions)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/Runtime%20Deps-Zero-success?style=flat-square)
@@ -93,3 +96,8 @@ azure-databricks-migration-toolkit/
 ## Author & License
 
 MIT License — **Taha Shaik** ([LinkedIn](https://www.linkedin.com/in/shaiktaha) · [GitHub](https://github.com/ShaikTaha1))
+
+## Production Hygiene (`v1.0.0`)
+
+- [`Dockerfile`](Dockerfile) · [`docs/ADR-001.md`](docs/ADR-001.md) · [`SECURITY.md`](SECURITY.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- Python `3.11` / `3.12` / `3.13` GitHub Actions matrix CI
